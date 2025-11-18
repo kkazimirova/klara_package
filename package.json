@@ -10,7 +10,7 @@
   "author": "klara.kazimirova@gmail.com",
   "license": "ISC",
   "devDependencies": {
-    "mocha": "^6.2.2"
+    "mocha": "^11.7.5"
   },
   "dependencies": {
     "fidasL-package": "git+https://github.com/FidasL/fidasL-package.git",
